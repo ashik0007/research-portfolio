@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#173a42"/><stop offset="1" stop-color="#091c23"/>
+    </linearGradient>
+    <linearGradient id="v" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#62efd7" stop-opacity=".4"/><stop offset="1" stop-color="#62efd7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v550H0z"/>
+  <g stroke="#789ca0" stroke-opacity=".48" stroke-width="1">
+    <path d="m75 348 330-164 323 161-329 165zM116 368l329-164m-289 184 329-164M196 408l329-164m-289 184 329-164M276 448l329-164m-289 184 329-164M356 488l329-164M116 328l323 162M157 308l323 162m-283-182 324 161M239 267l323 162M280 246l324 162M321 226l324 161M363 205l323 162"/>
+    <path d="M75 348v14l324 164 329-166v-15M399 511v15"/>
+  </g>
+  <path fill="url(#v)" d="m260 367 252-183 69 142-173 123z"/>
+  <g stroke="#6bf2d6" stroke-width="2">
+    <path opacity=".56" d="M260 367Q294 149 492 187M260 367q89-223 287-135M260 367q141-203 344-108M260 367q187-160 381-65"/>
+    <path d="M260 367q93-162 266-86m-266 86q138-133 329-58m-329 58q164-83 300-9m-300 9q146-44 245 19"/>
+    <ellipse cx="260" cy="367" rx="31" ry="15" opacity=".7"/>
+    <ellipse cx="260" cy="367" rx="18" ry="9"/>
+    <path d="M260 367v-55m-7 11 7-11 7 11"/>
+  </g>
+  <g stroke="#ffae75" stroke-width="2" stroke-dasharray="6 5">
+    <path d="m260 367 329-58-88 78m88-78V185m-88 202v-38"/>
+  </g>
+  <g fill="#ffae75">
+    <circle cx="589" cy="309" r="5"/><circle cx="589" cy="185" r="4"/><circle cx="501" cy="387" r="5"/>
+  </g>
+  <g stroke="#a9c1c1" stroke-opacity=".55">
+    <path d="M34 91V36h54m624 0h54v55M34 453v61h54m624 0h54v-61"/>
+    <path d="M589 185h91m-200-1h-50v-49m-169 207H138l-30-31"/>
+  </g>
+</svg>

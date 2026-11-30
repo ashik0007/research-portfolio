@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6G Integrated Sensing and Communication | Mahmudul Hassan Ashik</title><meta name="description" content="6G Integrated Sensing and Communication"><meta name="robots" content="index,follow">
+<link rel="canonical" href="https://mahmudulhassanashik.com/research/isac/"><meta property="og:title" content="6G Integrated Sensing and Communication | Mahmudul Hassan Ashik"><meta property="og:description" content="6G Integrated Sensing and Communication"><meta property="og:type" content="website"><meta property="og:url" content="https://mahmudulhassanashik.com/research/isac/">
+<meta property="og:site_name" content="Mahmudul Hassan Ashik"><meta property="og:image" content="https://mahmudulhassanashik.com/assets/field-social.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Illustration of wireless signals radiating across a grid">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../assets/style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="shell mast"><a class="brand" href="../../" aria-label="Mahmudul Hassan Ashik, home"><span class="monogram" aria-hidden="true">MA</span>Mahmudul Hassan Ashik</a><nav aria-label="Primary"><a href="../../">Home</a><a href="../../research/" aria-current="location">Research</a><a href="../../publications/">Publications</a><a href="../../projects/">Projects</a><a href="../../assets/CV-Mahmudul_Hassan_Ashik.pdf" aria-label="Open CV (PDF)">CV</a><a href="../../contact/">Contact</a></nav></div></header>
+<main class="shell" id="main" tabindex="-1"><a class="secondary" href="../../research/">Back to research</a><header class="pagehead"><p class="eyebrow">Research project</p>
+    <h1>6G Integrated Sensing and Communication</h1>
+    
+  </header><div class="article-layout with-visuals"><div><div class="prose"><h2>System architecture</h2>
+<p>The simulation brings together cellular network software, a channel emulator, and a sensing receiver. The network software generates communication traffic, and the emulator represents how the radio environment changes. The receiver uses the modeled signals to make sensing observations. This setup lets me evaluate sensing and communication within the same experiment.</p>
+
+
+<h2>Simulation scene</h2>
+<p>The modeled outdoor environment includes a base station, ground devices, and moving aerial objects. As the objects move, I compare their simulated paths with the tracks estimated from radio observations.</p>
+<h2>Initial results</h2>
+<h3>Benign scenario</h3>
+<p>In the benign simulation, I compare estimated tracks from the sensing sites with the simulator’s ground truth over time. The comparison shows where the estimates follow the simulated paths and where observations become intermittent.</p>
+<h3>Adversarial scenario</h3>
+<p>In the jamming simulation, sensing performance declined while downlink communication remained close to its baseline. Communication performance declined later as simulated interference increased. The preliminary result shows why ISAC systems need separate checks for sensing and communication quality.</p>
+</div></div>
+      <aside aria-label="Figures and project details"><dl class="facts"><div><dt>Status</dt><dd>Ongoing research</dd></div><div><dt>Areas</dt><dd>Integrated sensing and communication, Wireless resilience, 6G</dd></div></dl><div class="project-visuals">
+    <h2>System architecture</h2><figure class="paper-preview detail-figure"><a href="../../assets/isac-architecture.png" aria-label="View full-size figure. Architecture overview showing cellular network software, the emulated radio channel and the MATLAB sensing receiver."><img src="../../assets/isac-architecture.png" alt="Architecture overview showing cellular network software, the emulated radio channel and the MATLAB sensing receiver." width="1909" height="514" loading="lazy" decoding="async"></a></figure>
+    <div class="tracking-demo">
+      <h2>Benign scenario · Live tracking demo</h2>
+      <img src="../../assets/isac-tracking-still.png" width="1100" height="800" loading="lazy"
+        alt="Still from the MATLAB tracking simulation.">
+      <button type="button" data-tracking-src="../../assets/tracking_live_3d.gif">Play tracking demo</button>
+      <p>Dashed paths show simulated ground truth. Solid paths show estimated tracks.</p>
+      <script type="module" src="../../assets/tracking-demo.js"></script>
+    </div>
+    <h2>Adversarial scenario · Interference results</h2><figure class="paper-preview detail-figure"><a href="../../assets/isac.png" aria-label="View full-size figure. Full-frame ISAC result with qualitative interference labels. Sensing declines before communication."><img src="../../assets/isac.png" alt="Full-frame ISAC result with qualitative interference labels. Sensing declines before communication." width="1619" height="971" loading="lazy" decoding="async"></a></figure>
+  </div></aside></div></main><footer><div class="shell"><strong>Mahmudul Hassan Ashik</strong><span>George Mason University</span><a href="../../contact/">Contact</a></div></footer></body></html>
